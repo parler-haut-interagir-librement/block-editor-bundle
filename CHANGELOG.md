@@ -1,8 +1,32 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/block-editor-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.2-alpha - 2026-12-16
+
+### Changed
+
+- The development requirements take Symfony UX 3.9 (`symfony/stimulus-bundle`), for its hardening of the requests the
+  components answer.
+- The development requirements ask for the latest minor of each dependency (`twig/twig` 3.31,
+  `symfony/stimulus-bundle` 3.8).
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
+- Requires `phil/ujo` 0.2, the minor version published on 2026-12-15, and no earlier one.
+
+### Security
+
+- Requires `symfony/form`, `symfony/http-foundation` and `symfony/security-core` 8.2.2: the security releases of Symfony
+  of 2026-12-16 fix the advisories on the earlier versions, which are no longer accepted. The advisories fixed:
+  `symfony/form` `CVE-2026-151734` and `CVE-2026-149616`; `symfony/http-foundation` `CVE-2026-149603` (high),
+  `CVE-2026-149628` (high), `CVE-2026-151726` (high), `CVE-2026-149601`, `CVE-2026-149602`, `CVE-2026-149622`,
+  `CVE-2026-151222` and `CVE-2026-150267`; `symfony/security-core` `CVE-2026-149612`, `CVE-2026-151742` and
+  `CVE-2026-149627`.
+- Requires `phil/ujo-bundle` 0.1.3-alpha, its latest security release; earlier versions are no longer accepted.
 
 ## 0.1.1-alpha - 2026-11-20
 
