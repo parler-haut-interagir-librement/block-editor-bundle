@@ -6,6 +6,25 @@ All notable changes to `phil/block-editor-bundle` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-18
+
+### Changed
+
+- Requires `phil/ujo` 0.2.1, for `isBlank()`.
+- Accepts `phil/ujo` 0.3, the minor version its main branch opens, as well as 0.2.1.
+
+### Fixed
+
+- `BlockEditorType` reads a document of blank blocks posted without the editor — an empty paragraph, a list of empty
+  items, a toggle with nothing in it — as no value, `null`, as the editor itself saves it, so that `NotBlank` refuses
+  it on the server too; it read only a document without blocks so.
+
+### Security
+
+- Refuses `symfony/routing` before 8.2.2 when installed: the package runs it when the application has it, and the
+  security releases of Symfony of 2026-12-16 fix the advisories on the earlier versions, which are no longer accepted.
+  The advisories fixed: `symfony/routing` `CVE-2026-149619`, `CVE-2026-149620` and `CVE-2026-149621`.
+
 ## 0.1.2-alpha - 2026-12-16
 
 ### Changed

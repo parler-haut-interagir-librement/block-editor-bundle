@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b6927d9525f84ba080464f9ae18d25a1a923f70994b87e71b432cd4e9d6e3dce -->
+<!-- phil-dev source-sha256=7029ec0c564dd2a59bd45d8fda1d8c485cc01d58bab326eacd8c6f8af5966b0d -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,25 @@
 Tous les changements notables de `phil/block-editor-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-18
+
+### Modifié
+
+- Exige `phil/ujo` 0.2.1, pour `isBlank()`.
+- Accepte `phil/ujo` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.1.
+
+### Corrigé
+
+- `BlockEditorType` lit un document de blocs vides envoyé sans l'éditeur (un paragraphe vide, une liste d'éléments
+  vides, une bascule sans rien dedans) comme une absence de valeur, `null`, comme l'éditeur lui-même l'enregistre, si
+  bien que `NotBlank` le refuse aussi côté serveur ; il ne lisait ainsi qu'un document sans bloc.
+
+### Sécurité
+
+- Refuse `symfony/routing` avant la 8.2.2 quand il est installé : le paquet s'en sert à l'exécution quand l'application
+  l'a, et les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions antérieures, qui ne sont
+  plus acceptées. Les avis corrigés : `symfony/routing` `CVE-2026-149619`, `CVE-2026-149620` et `CVE-2026-149621`.
 
 ## 0.1.2-alpha - 2026-12-16
 
