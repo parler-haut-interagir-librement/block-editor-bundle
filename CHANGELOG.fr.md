@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=69660db98073416c47502744f7780d0def23b87a61b031fa893b7cf5bca59219 -->
+<!-- phil-dev source-sha256=5c9fc8dd9b7630d363fd73e6bfe27ba6f63382601ffca2dcde01bcaf24cc289f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/block-editor-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-29
+
+### Ajouté
+
+- L'événement `phil-block-editor:settle`, qui écrit tout de suite ce que l'éditeur allait enregistrer.
+
+### Corrigé
+
+- L'événement `change` d'un bloc précède l'événement `focus` du suivant, et Retour arrière ou Supprimer ne fusionne plus
+  un bloc avec celui qu'une autre personne tient.
 
 ## 0.1.5-alpha - 2026-12-26
 
