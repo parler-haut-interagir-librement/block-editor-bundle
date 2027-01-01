@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5c9fc8dd9b7630d363fd73e6bfe27ba6f63382601ffca2dcde01bcaf24cc289f -->
+<!-- phil-dev source-sha256=3160230277f208d75d091d969cef80fdaa709fe8f35f6676d1035687bc4387b2 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/block-editor-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2027-01-01
+
+### Corrigé
+
+- La feuille de style lisait sept jetons que `phil/ux-css` ne déclare pas : elle gardait ses valeurs de repli, claires,
+  sur une page sombre, et ignorait les couleurs du site. Elle lit ceux qui sont déclarés :
+  `--phil-color-surface-raised`, `--phil-color-brand-on-quiet`, `--phil-color-brand-fill-quiet`,
+  `--phil-color-info-fill-loud`, et `--phil-color-danger-on-quiet` avec ses semblables de `success` et de `warning`.
 
 ## 0.2.0-alpha - 2026-12-29
 
